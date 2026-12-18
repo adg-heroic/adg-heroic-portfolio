@@ -1,0 +1,45 @@
+/* ADG Heroic component layer — responsive navigation, motion and interaction */
+:root{--radius-card:20px;--shadow-card:0 18px 48px rgba(16,42,67,.08)}
+body{font-family:'Inter',sans-serif;color:var(--ink)}
+h1,h2,h3,h4,strong,.brand,.btn,.nav-cta{font-family:'Inter',sans-serif}
+.nav{position:relative;z-index:30;overflow:visible}
+.navlinks a{transition:color .2s ease}
+.navlinks a[aria-current="page"]{color:var(--navy);font-weight:700}
+.menu-toggle{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:#fff;color:var(--navy);cursor:pointer;align-items:center;justify-content:center}
+.menu-toggle svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round}
+.hero h1{font-family:'Inter',sans-serif}
+.stat strong,.service h3,.project-copy h3,.about-panel h3,.contact h2,.page-intro h1{font-family:'Inter',sans-serif}
+.service,.approach-card,.project,.about-panel{box-shadow:0 1px 0 rgba(16,42,67,.02)}
+.service:hover,.approach-card:hover{box-shadow:var(--shadow-card)}
+.page-intro h1{font-family:'Inter',sans-serif;font-size:clamp(2rem,4vw,2.625rem);font-weight:600;letter-spacing:-.045em}
+.page-intro p{line-height:1.75}
+.service-detail{align-items:start}
+.service-detail h2{font-family:'Inter',sans-serif}
+.gallery-arrow:focus-visible,.gallery-dot:focus-visible,.btn:focus-visible,.nav-cta:focus-visible,.navlinks a:focus-visible,.menu-toggle:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.reveal-ready{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}
+.reveal-ready.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:800px){
+ .nav{display:flex;flex-wrap:wrap;min-height:70px;height:auto;padding-top:9px;padding-bottom:9px;gap:10px}
+ .menu-toggle{display:inline-flex;order:2;margin-left:auto}
+ .nav-cta{order:3}
+ .navlinks{display:none;order:4;width:100%;padding:12px 0 5px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line)}
+ .navlinks.is-open{display:flex}
+ .navlinks a{padding:11px 4px;border-bottom:1px solid rgba(16,42,67,.07);font-size:.9rem}
+ .navlinks a:last-child{border-bottom:0}
+ .hero{min-height:0}
+ .page-intro h1{font-size:29px}
+}
+@media(max-width:480px){
+ .menu-toggle{width:40px;height:40px}
+ .nav-cta{padding:10px 13px}
+ .hero{padding:54px 20px}
+ .stats{grid-template-columns:1fr;gap:0}
+ .stat,.stat:first-child{padding:14px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .stat:last-child{border-bottom:0}
+ .approach-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .reveal-ready,.reveal-ready.is-visible{opacity:1;transform:none;transition:none}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+}
