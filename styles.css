@@ -61,3 +61,6 @@ body{font-family:'Inter',sans-serif;color:#021C2B}
  .service-detail{grid-template-columns:42px 1fr}
  .service-detail .service-icon{width:40px;height:40px}
 }
+
+/* Keep the Inter type system consistent across every page */
+.hero h1,.section h2,.page-intro h1,.service h3,.service-detail h2,.project-copy h3,.about-panel h3,.stat strong,.orbit-label strong,.brand,.contact h2,.approach-card h3{font-family:'Inter',sans-serif!important}
