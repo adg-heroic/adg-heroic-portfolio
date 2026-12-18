@@ -11,18 +11,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/components.css">
 <title>ADG Heroic | Digital Solutions Agency</title>
 </head>
 <body>
 <header class="wrap nav">
 <a class="brand" href="index.html" aria-label="ADG Heroic home"><img src="images/favicon.svg" alt="ADG Heroic logo"><span class="brand-name">ADG HEROIC</span></a>
-<nav class="navlinks" aria-label="Main navigation">
+<nav class="navlinks" id="primary-navigation" aria-label="Main navigation">
 <a href="index.html" aria-current="page">Home</a>
 <a href="services.html">Services</a>
 <a href="work.html">Our Work</a>
 <a href="about.html">About Us</a>
-</nav>
+</nav><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="nav-cta" href="#lets-talk">Let's Talk ↗</a>
 </header>
 <main id="top">
@@ -78,6 +79,8 @@
 </section>
 </main>
 <footer class="wrap footer"><div>© <span class="year"></span> ADG Heroic. Built with intention.</div><div><a href="https://github.com/adg-heroic" target="_blank" rel="noopener noreferrer">GitHub ↗</a> · <a href="#top">Back to top ↑</a></div></footer>
-<script>document.querySelectorAll('.year').forEach(el=>el.textContent=new Date().getFullYear());</script>
+
+<script src="js/main.js" defer></script>
+<script src="js/animations.js" defer></script>
 </body>
 </html>
